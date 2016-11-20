@@ -1,5 +1,3 @@
-Notes:
-
 ### Top level entities (Collections) and their data attributes
 
 - Events
